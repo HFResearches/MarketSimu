@@ -1,1 +1,0 @@
-/data/data/com.termux/files/usr/bin/c++ -g -Xlinker --dependency-file=CMakeFiles/MarketSimu.dir/link.d CMakeFiles/MarketSimu.dir/src/MarketData.cpp.o CMakeFiles/MarketSimu.dir/src/Rand.cpp.o CMakeFiles/MarketSimu.dir/src/main.cpp.o -o MarketSimu
